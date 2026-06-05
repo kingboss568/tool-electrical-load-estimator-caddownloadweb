@@ -1,0 +1,45 @@
+Electrical Load Estimator
+
+Electrical Load Estimator is a practical mep engineering workspace for QA lead teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://electrical-load.caddownloadweb.com/
+- https://electrical-load.caddownloadweb.com/tool/
+- https://electrical-load.caddownloadweb.com/workspace/
+- https://electrical-load.caddownloadweb.com/reports/
+- https://electrical-load.caddownloadweb.com/guides/
+- https://electrical-load.caddownloadweb.com/library/
+- https://electrical-load.caddownloadweb.com/templates/
+- https://electrical-load.caddownloadweb.com/compare/
+- https://electrical-load.caddownloadweb.com/checklists/
+- https://electrical-load.caddownloadweb.com/integrations/
+- https://electrical-load.caddownloadweb.com/settings/
+- https://electrical-load.caddownloadweb.com/plans/
+- https://electrical-load.caddownloadweb.com/faq/
+- https://electrical-load.caddownloadweb.com/privacy/
+- https://electrical-load.caddownloadweb.com/about/
+- https://electrical-load.caddownloadweb.com/guides/estimate-service-loads-1/
+- https://electrical-load.caddownloadweb.com/guides/prepare-coordination-notes-2/
+- https://electrical-load.caddownloadweb.com/guides/screen-clashes-3/
+- https://electrical-load.caddownloadweb.com/guides/build-a-symbol-schedule-4/
+- https://electrical-load.caddownloadweb.com/guides/score-a-checklist-5/
+- https://electrical-load.caddownloadweb.com/guides/document-open-risks-6/
+- https://electrical-load.caddownloadweb.com/guides/estimate-service-loads-7/
+- https://electrical-load.caddownloadweb.com/guides/prepare-coordination-notes-8/
+- https://electrical-load.caddownloadweb.com/guides/screen-clashes-9/
+- https://electrical-load.caddownloadweb.com/guides/build-a-symbol-schedule-10/
+- https://electrical-load.caddownloadweb.com/guides/score-a-checklist-11/
+- https://electrical-load.caddownloadweb.com/guides/document-open-risks-12/
+- https://electrical-load.caddownloadweb.com/guides/estimate-service-loads-13/
+- https://electrical-load.caddownloadweb.com/guides/prepare-coordination-notes-14/
+- https://electrical-load.caddownloadweb.com/guides/screen-clashes-15/
+- https://electrical-load.caddownloadweb.com/guides/build-a-symbol-schedule-16/
+- https://electrical-load.caddownloadweb.com/guides/score-a-checklist-17/
+- https://electrical-load.caddownloadweb.com/guides/document-open-risks-18/
+- https://electrical-load.caddownloadweb.com/guides/estimate-service-loads-19/
+- https://electrical-load.caddownloadweb.com/guides/prepare-coordination-notes-20/
+- https://electrical-load.caddownloadweb.com/guides/screen-clashes-21/
+- https://electrical-load.caddownloadweb.com/guides/build-a-symbol-schedule-22/
+- https://electrical-load.caddownloadweb.com/guides/score-a-checklist-23/
+- https://electrical-load.caddownloadweb.com/guides/document-open-risks-24/
+- https://electrical-load.caddownloadweb.com/guides/estimate-service-loads-25/
